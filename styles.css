@@ -750,6 +750,45 @@ h1, h2, h3, h4 {
 }
 
 /* ============================================
+   REDES SOCIALES
+   ============================================ */
+.social {
+  background: var(--warm-white);
+  padding: 80px 0;
+}
+.social__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+.social__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 40px 24px;
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1px solid var(--muted);
+  text-decoration: none;
+  color: var(--secondary);
+  transition: all 0.3s ease;
+}
+.social__card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  border-color: var(--accent);
+}
+.social__card svg { color: var(--accent); }
+.social__name { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; }
+.social__handle { color: var(--muted); font-size: 0.9rem; }
+.social__card--instagram:hover svg { color: #E1306C; }
+.social__card--facebook:hover svg { color: #1877F2; }
+.social__card--pinterest:hover svg { color: #E60023; }
+.social__card--tiktok:hover svg { color: #000000; }
+
+/* ============================================
    FOOTER
    ============================================ */
 .footer {
@@ -888,6 +927,10 @@ h1, h2, h3, h4 {
     grid-template-columns: 1fr;
     gap: 32px;
   }
+}
+
+@media (max-width: 768px) {
+  .social__grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 480px) {
