@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amoretta — Velas Aromáticas Artesanales</title>
+  <meta name="description" content="Velas aromáticas artesanales. Descubre nuestra colección por olores y signos zodiacales.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">Amoretta</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#sobre-nosotros">Nosotros</a></li>
+      <li><a href="#olores">Olores</a></li>
+      <li><a href="#zodiacal">Zodiacal</a></li>
+      <li><a href="#destacado">Destacado</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__tagline">Velas aromáticas artesanales</p>
+      <h1 class="hero__title">Amoretta</h1>
+      <p class="hero__subtitle">Ilumina cada momento con aromas que cuentan historias. Velas hechas a mano, pensadas para tu espacio y tu signo.</p>
+      <a href="#olores" class="btn btn--primary">Explorar Colección</a>
+    </div>
+    <div class="hero__image">
+      <img src="https://picsum.photos/seed/candle1/800/600" alt="Vela aromática artesanal" loading="eager">
+    </div>
+  </section>
+
+  <!-- 2. SOBRE NOSOTROS -->
+  <section class="about" id="sobre-nosotros">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image">
+          <img src="https://picsum.photos/seed/candle2/600/400" alt="Proceso artesanal de velas" loading="lazy">
+        </div>
+        <div class="about__text">
+          <h2 class="section-title">Nuestra Historia</h2>
+          <p class="about__lead">Amoretta nació de la pasión por los aromas y el deseo de crear momentos únicos.</p>
+          <p>Cada vela es elaborada a mano con cera de soja 100% natural, mechas de algodón y fragancias premium. Creemos que un buen aroma puede transformar un espacio, calmar la mente y conectar contigo mismo.</p>
+          <p>Nuestra filosofía es simple: menos es más. Cada vela está diseñada para ser una experiencia sensorial completa, desde el primer encendido hasta la última gota de cera.</p>
+          <div class="about__values">
+            <div class="about__value">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              <span>100% Natural</span>
+            </div>
+            <div class="about__value">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span>Hecho a mano</span>
+            </div>
+            <div class="about__value">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>Eco-friendly</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. COLECCIÓN POR OLORES -->
+  <section class="scents" id="olores">
+    <div class="container">
+      <h2 class="section-title section-title--center">Colección por Olores</h2>
+      <p class="section-subtitle">Descubre el aroma que resuena contigo</p>
+      <div class="scents__grid">
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/lavanda/400/300" alt="Vela de Lavanda" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Lavanda</h3>
+            <p class="scent-card__desc">Calma y serenidad. Perfecta para momentos de relajación y meditación.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$320 MXN</span>
+              <span class="badge badge--sage">Relajante</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/vainilla/400/300" alt="Vela de Vainilla" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Vainilla</h3>
+            <p class="scent-card__desc">Dulzura reconfortante. Un clásico que abraza y envuelve cualquier espacio.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$280 MXN</span>
+              <span class="badge badge--sage">Cálido</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/canela/400/300" alt="Vela de Canela" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Canela</h3>
+            <p class="scent-card__desc">Especias cálidas que evocan hogar, otoño y noches junto al fuego.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$300 MXN</span>
+              <span class="badge badge--sage">Energizante</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/jazmin/400/300" alt="Vela de Jazmín" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Jazmín</h3>
+            <p class="scent-card__desc">Floral delicado y romántico. Ideal para espacios íntimos y especiales.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$350 MXN</span>
+              <span class="badge badge--sage">Floral</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/sandalo/400/300" alt="Vela de Sándalo" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Sándalo</h3>
+            <p class="scent-card__desc">Madera nobles y terrosas. Profundo, sofisticado y atemporal.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$420 MXN</span>
+              <span class="badge badge--sage">Amaderado</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="scent-card">
+          <div class="scent-card__image">
+            <img src="https://picsum.photos/seed/rosa/400/300" alt="Vela de Rosa" loading="lazy">
+          </div>
+          <div class="scent-card__body">
+            <h3 class="scent-card__name">Rosa</h3>
+            <p class="scent-card__desc">Pétalos frescos y elegantes. Un aroma que celebra la feminidad natural.</p>
+            <div class="scent-card__footer">
+              <span class="scent-card__price">$340 MXN</span>
+              <span class="badge badge--sage">Floral</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. COLECCIÓN ZODIACAL -->
+  <section class="zodiac" id="zodiacal">
+    <div class="container">
+      <h2 class="section-title section-title--center">Colección Zodiacal</h2>
+      <p class="section-subtitle">Encuentra la vela perfecta para tu signo</p>
+
+      <div class="zodiac__filters">
+        <button class="zodiac__filter active" data-filter="all">Todos</button>
+        <button class="zodiac__filter" data-filter="tierra">🌍 Tierra</button>
+        <button class="zodiac__filter" data-filter="aire">💨 Aire</button>
+        <button class="zodiac__filter" data-filter="agua">💧 Agua</button>
+        <button class="zodiac__filter" data-filter="fuego">🔥 Fuego</button>
+      </div>
+
+      <div class="zodiac__grid">
+
+        <article class="zodiac-card" data-elemento="tierra">
+          <div class="zodiac-card__icon">♑</div>
+          <h3 class="zodiac-card__name">Capricornio</h3>
+          <p class="zodiac-card__scent">Sándalo & Cedro</p>
+          <span class="zodiac-card__price">$450 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="aire">
+          <div class="zodiac-card__icon">♒</div>
+          <h3 class="zodiac-card__name">Acuario</h3>
+          <p class="zodiac-card__scent">Eucalipto & Menta</p>
+          <span class="zodiac-card__price">$380 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="agua">
+          <div class="zodiac-card__icon">♓</div>
+          <h3 class="zodiac-card__name">Piscis</h3>
+          <p class="zodiac-card__scent">Jazmín & Algodón</p>
+          <span class="zodiac-card__price">$350 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="fuego">
+          <div class="zodiac-card__icon">♈</div>
+          <h3 class="zodiac-card__name">Aries</h3>
+          <p class="zodiac-card__scent">Canela & Naranja</p>
+          <span class="zodiac-card__price">$320 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="tierra">
+          <div class="zodiac-card__icon">♉</div>
+          <h3 class="zodiac-card__name">Tauro</h3>
+          <p class="zodiac-card__scent">Vainilla & Cacao</p>
+          <span class="zodiac-card__price">$360 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="aire">
+          <div class="zodiac-card__icon">♊</div>
+          <h3 class="zodiac-card__name">Géminis</h3>
+          <p class="zodiac-card__scent">Limón & Albahaca</p>
+          <span class="zodiac-card__price">$300 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="agua">
+          <div class="zodiac-card__icon">♋</div>
+          <h3 class="zodiac-card__name">Cáncer</h3>
+          <p class="zodiac-card__scent">Rosa & Mosqueta</p>
+          <span class="zodiac-card__price">$340 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="fuego">
+          <div class="zodiac-card__icon">♌</div>
+          <h3 class="zodiac-card__name">Leo</h3>
+          <p class="zodiac-card__scent">Frankincense & Oro</p>
+          <span class="zodiac-card__price">$450 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="tierra">
+          <div class="zodiac-card__icon">♍</div>
+          <h3 class="zodiac-card__name">Virgo</h3>
+          <p class="zodiac-card__scent">Lavanda & Manzanilla</p>
+          <span class="zodiac-card__price">$320 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="aire">
+          <div class="zodiac-card__icon">♎</div>
+          <h3 class="zodiac-card__name">Libra</h3>
+          <p class="zodiac-card__scent">Pétalos de Rosa</p>
+          <span class="zodiac-card__price">$350 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="agua">
+          <div class="zodiac-card__icon">♏</div>
+          <h3 class="zodiac-card__name">Escorpio</h3>
+          <p class="zodiac-card__scent">Oud & Amber</p>
+          <span class="zodiac-card__price">$420 MXN</span>
+        </article>
+
+        <article class="zodiac-card" data-elemento="fuego">
+          <div class="zodiac-card__icon">♐</div>
+          <h3 class="zodiac-card__name">Sagitario</h3>
+          <p class="zodiac-card__scent">Pino & Tabaco</p>
+          <span class="zodiac-card__price">$380 MXN</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRODUCTO DESTACADO -->
+  <section class="featured" id="destacado">
+    <div class="featured__image">
+      <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=1200&q=80" alt="Vela destacada Amoretta" loading="lazy">
+    </div>
+    <div class="featured__content">
+      <span class="featured__badge">Edición Limitada</span>
+      <h2 class="section-title">Colección Luna Llena</h2>
+      <p class="featured__desc">Una edición especial inspirada en las fases lunares. Cada vela captura la energía única de una luna llena con mezclas exclusivas de aceites esenciales, cera de soja premium y una mecha de madera que crepita suavemente.</p>
+      <ul class="featured__features">
+        <li>✦ 40 horas de quemado</li>
+        <li>✦ Cera de soja 100% natural</li>
+        <li>✦ Mecha de madera ecológica</li>
+        <li>✦ Frasco de vidrio reutilizable</li>
+      </ul>
+      <div class="featured__price">
+        <span class="featured__price-value">$450 MXN</span>
+        <a href="#contacto" class="btn btn--primary">Ordenar Ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIOS -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <h2 class="section-title section-title--center">Lo Que Dicen Nuestros Clientes</h2>
+      <div class="testimonials__grid">
+
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"La vela de lavanda se ha vuelto mi ritual nocturno. El aroma es increíblemente auténtico y dura muchísimo. Ya pedí mi tercera."</p>
+          <footer class="testimonial__author">
+            <strong>María García</strong>
+            <span>Ciudad de México</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Compré la de mi signo zodiacal (Leo) como regalo y quedé fascinada. La presentación es hermosa y el aroma es sofisticado. Definitivamente volveré a pedir."</p>
+          <footer class="testimonial__author">
+            <strong>Ana Ruiz</strong>
+            <span>Guadalajara</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">"Amoretta es mi marca favorita de velas. La calidad se nota desde el empaque hasta el último minuto de quemado. La de sándalo es mi favorita absoluta."</p>
+          <footer class="testimonial__author">
+            <strong>Carolina López</strong>
+            <span>Monterrey</span>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REDES SOCIALES -->
+  <section class="social" id="redes">
+    <div class="container">
+      <h2 class="section-title section-title--center">Síguenos</h2>
+      <p class="section-subtitle">Sé parte de la comunidad Amoretta</p>
+      <div class="social__grid">
+        <a href="https://instagram.com/amoretta.mx" target="_blank" rel="noopener" class="social__card social__card--instagram">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          <span class="social__name">Instagram</span>
+          <span class="social__handle">@amoretta.mx</span>
+        </a>
+        <a href="https://facebook.com/amoretta.mx" target="_blank" rel="noopener" class="social__card social__card--facebook">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          <span class="social__name">Facebook</span>
+          <span class="social__handle">Amoretta.mx</span>
+        </a>
+        <a href="https://pinterest.com/amoretta" target="_blank" rel="noopener" class="social__card social__card--pinterest">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 21l2-7.5M8 13.5l4 6.5M12 8.5c0-2.5 2-4 4-4s3 1.5 3 3.5-1.5 4-3.5 4c-.5 0-1-.2-1-.2"/></svg>
+          <span class="social__name">Pinterest</span>
+          <span class="social__handle">amoretta</span>
+        </a>
+        <a href="https://tiktok.com/@amoretta.mx" target="_blank" rel="noopener" class="social__card social__card--tiktok">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          <span class="social__name">TikTok</span>
+          <span class="social__handle">@amoretta.mx</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <h2 class="section-title">Hablemos</h2>
+          <p>¿Tienes preguntas, pedidos especiales o simplemente quieres saludar? Escríbenos.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>hola@amoretta.mx</span>
+            </div>
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Ciudad de México, México</span>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="#" aria-label="Instagram">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 21l2-7.5M8 13.5l4 6.5M12 8.5c0-2.5 2-4 4-4s3 1.5 3 3.5-1.5 4-3.5 4c-.5 0-1-.2-1-.2"/></svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" required>
+              <option value="">Selecciona un tema</option>
+              <option value="pedido">Pedido especial</option>
+              <option value="mayoreo">Venta mayoreo</option>
+              <option value="colaboracion">Colaboración</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar Mensaje</button>
+          <div class="form-success" id="formSuccess">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>¡Mensaje enviado! Te responderemos pronto.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">Amoretta</span>
+          <p class="footer__tagline">Velas aromáticas artesanales. Hechas con amor en México.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Catálogo</h4>
+          <ul>
+            <li><a href="#olores">Por Olores</a></li>
+            <li><a href="#zodiacal">Zodiacal</a></li>
+            <li><a href="#destacado">Edición Limitada</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#sobre-nosotros">Nosotros</a></li>
+            <li><a href="#redes">Redes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Envíos</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Amoretta.mx — Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
